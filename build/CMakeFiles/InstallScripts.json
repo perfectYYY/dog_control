@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/leon/Desktop/damiao_new1/build/cmake_install.cmake",
+		"/Users/leon/Desktop/damiao_new1/build/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

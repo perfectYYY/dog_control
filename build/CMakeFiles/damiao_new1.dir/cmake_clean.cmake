@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "damiao_new1.map"
+  "CMakeFiles/damiao_new1.dir/Core/Src/arm_controller.c.obj"
+  "CMakeFiles/damiao_new1.dir/Core/Src/arm_controller.c.obj.d"
+  "CMakeFiles/damiao_new1.dir/Core/Src/arm_kinematics.c.obj"
+  "CMakeFiles/damiao_new1.dir/Core/Src/arm_kinematics.c.obj.d"
+  "CMakeFiles/damiao_new1.dir/Core/Src/dm4310_posvel.c.obj"
+  "CMakeFiles/damiao_new1.dir/Core/Src/dm4310_posvel.c.obj.d"
+  "CMakeFiles/damiao_new1.dir/Core/Src/fdcan.c.obj"
+  "CMakeFiles/damiao_new1.dir/Core/Src/fdcan.c.obj.d"
+  "CMakeFiles/damiao_new1.dir/Core/Src/gpio.c.obj"
+  "CMakeFiles/damiao_new1.dir/Core/Src/gpio.c.obj.d"
+  "CMakeFiles/damiao_new1.dir/Core/Src/main.c.obj"
+  "CMakeFiles/damiao_new1.dir/Core/Src/main.c.obj.d"
+  "CMakeFiles/damiao_new1.dir/Core/Src/protocol_handler.c.obj"
+  "CMakeFiles/damiao_new1.dir/Core/Src/protocol_handler.c.obj.d"
+  "CMakeFiles/damiao_new1.dir/Core/Src/stm32h7xx_hal_msp.c.obj"
+  "CMakeFiles/damiao_new1.dir/Core/Src/stm32h7xx_hal_msp.c.obj.d"
+  "CMakeFiles/damiao_new1.dir/Core/Src/stm32h7xx_it.c.obj"
+  "CMakeFiles/damiao_new1.dir/Core/Src/stm32h7xx_it.c.obj.d"
+  "CMakeFiles/damiao_new1.dir/Core/Src/syscalls.c.obj"
+  "CMakeFiles/damiao_new1.dir/Core/Src/syscalls.c.obj.d"
+  "CMakeFiles/damiao_new1.dir/Core/Src/sysmem.c.obj"
+  "CMakeFiles/damiao_new1.dir/Core/Src/sysmem.c.obj.d"
+  "CMakeFiles/damiao_new1.dir/USB_DEVICE/App/usb_device.c.obj"
+  "CMakeFiles/damiao_new1.dir/USB_DEVICE/App/usb_device.c.obj.d"
+  "CMakeFiles/damiao_new1.dir/USB_DEVICE/App/usbd_cdc_if.c.obj"
+  "CMakeFiles/damiao_new1.dir/USB_DEVICE/App/usbd_cdc_if.c.obj.d"
+  "CMakeFiles/damiao_new1.dir/USB_DEVICE/App/usbd_desc.c.obj"
+  "CMakeFiles/damiao_new1.dir/USB_DEVICE/App/usbd_desc.c.obj.d"
+  "CMakeFiles/damiao_new1.dir/USB_DEVICE/Target/usbd_conf.c.obj"
+  "CMakeFiles/damiao_new1.dir/USB_DEVICE/Target/usbd_conf.c.obj.d"
+  "CMakeFiles/damiao_new1.dir/startup_stm32h723xx.s.obj"
+  "damiao_new1"
+  "damiao_new1.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang ASM C)
+  include(CMakeFiles/damiao_new1.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

@@ -1,0 +1,2 @@
+../Core/Src/arm_kinematics.c:27:6:Arm_Forward_Kinematics	1
+../Core/Src/arm_kinematics.c:62:5:Arm_Inverse_Kinematics	7

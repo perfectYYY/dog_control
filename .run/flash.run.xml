@@ -1,0 +1,17 @@
+# CLion 运行配置
+# 烧录到 STM32
+
+# 配置说明:
+# 1. 将此文件复制到 .idea/runConfigurations/
+# 2. 或者在 CLion 中手动创建运行配置
+
+# Program: ${PROJECT_DIR}/build/${PROJECT_NAME}.elf
+# Working directory: ${PROJECT_DIR}
+# Interpreter: shell
+# Executable: /usr/local/bin/openocd
+
+# 烧录命令 (使用 CMSIS-DAP)
+-f openocd/stm32h723.cfg -c "program build/damiao_new1.elf verify reset exit"
+
+# 调试命令 (使用 CMSIS-DAP)
+# -f openocd/stm32h723.cfg -c "program build/damiao_new1.elf verify reset" -c "init" -c "reset halt"

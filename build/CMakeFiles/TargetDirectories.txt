@@ -1,0 +1,7 @@
+/Users/leon/Desktop/damiao_new1/build/CMakeFiles/damiao_new1.dir
+/Users/leon/Desktop/damiao_new1/build/CMakeFiles/edit_cache.dir
+/Users/leon/Desktop/damiao_new1/build/CMakeFiles/rebuild_cache.dir
+/Users/leon/Desktop/damiao_new1/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+/Users/leon/Desktop/damiao_new1/build/cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir
+/Users/leon/Desktop/damiao_new1/build/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+/Users/leon/Desktop/damiao_new1/build/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir
